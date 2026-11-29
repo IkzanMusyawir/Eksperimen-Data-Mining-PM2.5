@@ -1,0 +1,49 @@
+lokasi,variabel,jumlah_kandidat_outlier,batas_bawah,batas_atas
+Bulukumba,pm2_5_ug_m3,1884,-7.450000000000001,33.75
+Bulukumba,temperature_2m_c,36,18.1,33.300000000000004
+Bulukumba,relative_humidity_2m_pct,245,50.0,122.0
+Bulukumba,precipitation_mm,3829,-0.15000000000000002,0.25
+Bulukumba,wind_speed_10m_kmh,183,-3.0000000000000004,14.600000000000001
+Bulukumba,wind_direction_10m_deg,0,-254.5,645.5
+Makale (Tana Toraja),pm2_5_ug_m3,560,-2.6500000000000004,19.35
+Makale (Tana Toraja),temperature_2m_c,2,13.799999999999995,31.400000000000006
+Makale (Tana Toraja),relative_humidity_2m_pct,76,48.0,128.0
+Makale (Tana Toraja),precipitation_mm,3948,-0.15000000000000002,0.25
+Makale (Tana Toraja),wind_speed_10m_kmh,1032,-3.9499999999999997,11.649999999999999
+Makale (Tana Toraja),wind_direction_10m_deg,0,-185.0,503.0
+Makassar,pm2_5_ug_m3,1081,-9.55,44.45
+Makassar,temperature_2m_c,11,20.500000000000004,34.099999999999994
+Makassar,relative_humidity_2m_pct,58,40.0,120.0
+Makassar,precipitation_mm,4143,-0.15000000000000002,0.25
+Makassar,wind_speed_10m_kmh,726,-2.500000000000001,15.100000000000001
+Makassar,wind_direction_10m_deg,0,-232.5,587.5
+Malili (Luwu Timur),pm2_5_ug_m3,837,-3.8999999999999995,21.7
+Malili (Luwu Timur),temperature_2m_c,62,18.75,32.75
+Malili (Luwu Timur),relative_humidity_2m_pct,350,56.0,120.0
+Malili (Luwu Timur),precipitation_mm,4596,-0.15000000000000002,0.25
+Malili (Luwu Timur),wind_speed_10m_kmh,236,-2.6999999999999997,10.899999999999999
+Malili (Luwu Timur),wind_direction_10m_deg,0,-186.0,494.0
+Masamba (Luwu Utara),pm2_5_ug_m3,624,-4.7,21.700000000000003
+Masamba (Luwu Utara),temperature_2m_c,1,18.599999999999998,33.0
+Masamba (Luwu Utara),relative_humidity_2m_pct,41,54.0,118.0
+Masamba (Luwu Utara),precipitation_mm,3723,-0.30000000000000004,0.5
+Masamba (Luwu Utara),wind_speed_10m_kmh,354,-2.499999999999999,8.7
+Masamba (Luwu Utara),wind_direction_10m_deg,0,-253.5,638.5
+Parepare,pm2_5_ug_m3,919,-0.6000000000000005,17.8
+Parepare,temperature_2m_c,241,20.150000000000006,32.55
+Parepare,relative_humidity_2m_pct,734,46.5,114.5
+Parepare,precipitation_mm,3279,-0.15000000000000002,0.25
+Parepare,wind_speed_10m_kmh,119,-5.049999999999999,27.349999999999998
+Parepare,wind_direction_10m_deg,0,-110.5,429.5
+Selayar,pm2_5_ug_m3,302,-1.1499999999999995,15.25
+Selayar,temperature_2m_c,227,22.200000000000003,31.799999999999997
+Selayar,relative_humidity_2m_pct,558,53.5,105.5
+Selayar,precipitation_mm,3038,-0.15000000000000002,0.25
+Selayar,wind_speed_10m_kmh,87,-5.199999999999999,30.8
+Selayar,wind_direction_10m_deg,0,-169.5,522.5
+Watampone (Bone),pm2_5_ug_m3,1856,-2.799999999999999,20.4
+Watampone (Bone),temperature_2m_c,17,19.349999999999994,34.150000000000006
+Watampone (Bone),relative_humidity_2m_pct,124,51.0,115.0
+Watampone (Bone),precipitation_mm,3679,-0.15000000000000002,0.25
+Watampone (Bone),wind_speed_10m_kmh,93,-4.2,18.200000000000003
+Watampone (Bone),wind_direction_10m_deg,0,-62.5,477.5

@@ -1,0 +1,6 @@
+time,lokasi,pm2_5_ug_m3,temperature_2m_c,relative_humidity_2m_pct,precipitation_mm,wind_speed_10m_kmh,wind_direction_10m_deg
+2024-01-01 00:00:00,Watampone (Bone),9.7,25.5,95,0.0,3.8,229
+2024-01-01 01:00:00,Watampone (Bone),9.8,25.6,94,0.1,1.0,315
+2024-01-01 02:00:00,Watampone (Bone),10.0,25.2,97,0.2,0.7,270
+2024-01-01 03:00:00,Watampone (Bone),10.2,24.8,97,0.0,1.9,248
+2024-01-01 04:00:00,Watampone (Bone),10.2,24.9,97,0.0,2.9,263

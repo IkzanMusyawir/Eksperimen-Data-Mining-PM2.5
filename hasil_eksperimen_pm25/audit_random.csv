@@ -1,0 +1,3 @@
+﻿skenario,lokasi_uji,model,inner_cv_MAE,best_params,konfigurasi_valid
+Random Split,20% data acak,RFR,5.9771881143740115,"{'max_depth': 20, 'min_samples_leaf': 2, 'n_estimators': 200}",True
+Random Split,20% data acak,LinearSVR,5.107034359596115,"{'model__C': 0.1, 'model__epsilon': 0.0}",True

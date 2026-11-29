@@ -1,0 +1,25 @@
+lokasi_uji,model,rata2_aktual,rata2_prediksi,bias (pred - aktual)
+Bulukumba,LinearSVR,15.267,9.074,-6.193
+Bulukumba,MLR,15.267,10.97,-4.297
+Bulukumba,RFR,15.267,11.659,-3.608
+Makale (Tana Toraja),LinearSVR,8.772,12.734,3.962
+Makale (Tana Toraja),MLR,8.772,15.339,6.567
+Makale (Tana Toraja),RFR,8.772,14.063,5.291
+Makassar,LinearSVR,19.129,8.23,-10.9
+Makassar,MLR,19.129,9.699,-9.431
+Makassar,RFR,19.129,9.376,-9.753
+Malili (Luwu Timur),LinearSVR,9.544,9.065,-0.478
+Malili (Luwu Timur),MLR,9.544,11.989,2.445
+Malili (Luwu Timur),RFR,9.544,12.154,2.61
+Masamba (Luwu Utara),LinearSVR,9.058,9.749,0.691
+Masamba (Luwu Utara),MLR,9.058,12.563,3.505
+Masamba (Luwu Utara),RFR,9.058,13.263,4.205
+Parepare,LinearSVR,9.148,8.09,-1.058
+Parepare,MLR,9.148,9.832,0.684
+Parepare,RFR,9.148,10.125,0.977
+Selayar,LinearSVR,7.236,8.354,1.119
+Selayar,MLR,7.236,10.404,3.168
+Selayar,RFR,7.236,10.336,3.101
+Watampone (Bone),LinearSVR,10.233,8.438,-1.795
+Watampone (Bone),MLR,10.233,10.604,0.371
+Watampone (Bone),RFR,10.233,12.174,1.941

@@ -1,0 +1,10 @@
+Metrik,Model A,Model B,Jumlah Lokasi,Statistik W,p-value,p-value Holm,Signifikan (Holm)
+MAE,LinearSVR,RFR,8,4.0,0.0546875,0.4375,False
+MAE,LinearSVR,MLR,8,5.0,0.078125,0.46875,False
+MAE,RFR,MLR,8,7.0,0.1484375,0.59375,False
+RMSE,LinearSVR,RFR,8,7.0,0.1484375,0.59375,False
+RMSE,LinearSVR,MLR,8,11.0,0.3828125,0.59375,False
+RMSE,RFR,MLR,8,4.0,0.0546875,0.4375,False
+R2,LinearSVR,RFR,8,5.0,0.078125,0.46875,False
+R2,LinearSVR,MLR,8,9.0,0.25,0.59375,False
+R2,RFR,MLR,8,3.0,0.0390625,0.3515625,False
