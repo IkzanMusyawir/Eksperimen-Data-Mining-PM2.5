@@ -1,0 +1,39 @@
+Lisensi Penggunaan Akademik dan Edukasi (Non-Komersial)
+Copyright (c) 2026 Ikzan Musyawir
+
+1. Kode Sumber, Notebook, dan Dokumentasi
+   Dengan ini diberikan izin kepada siapa pun untuk menggunakan, menyalin,
+   memodifikasi, dan mendistribusikan ulang kode sumber, notebook Jupyter
+   (`EKSPERIMEN DAMING.ipynb`, `EVALUASI HASIL.ipynb`), serta berkas
+   dokumentasi dalam repositori ini secara gratis khusus untuk keperluan
+   akademik, penelitian ilmiah, dan pembelajaran/edukasi (non-komersial),
+   dengan syarat:
+   - Pemberitahuan hak cipta di atas dan teks lisensi ini harus disertakan
+     pada setiap salinan atau bagian substansial dari perangkat lunak.
+   - Setiap publikasi, laporan, atau karya turunan yang menggunakan repositori
+     ini wajib mencantumkan sitasi/atribusi kepada penulis sebagaimana
+     tercantum pada bagian Sitasi di `README.md`.
+   - Penggunaan untuk tujuan komersial tidak diperkenankan tanpa izin
+     tertulis terlebih dahulu dari pemilik hak cipta.
+
+2. Dataset dan Data Pihak Ketiga (`dataset_pm25_meteorologi_sulawesi_selatan_2024_2026.csv`)
+   Dataset dalam repositori ini dikompilasi dari layanan Open-Meteo
+   (Air Quality API dan Weather API) yang memuat informasi dari Copernicus
+   Atmosphere Monitoring Service (CAMS). Data Open-Meteo/CAMS tersedia di
+   bawah lisensi Creative Commons Attribution 4.0 International (CC BY 4.0):
+   https://creativecommons.org/licenses/by/4.0/
+
+   Atribusi wajib sumber data:
+   "Contains Copernicus Atmosphere Monitoring Service information [2024-2026]
+   and/or modified Copernicus Atmosphere Monitoring Service information
+   [2024-2026]. Neither the European Commission nor ECMWF is responsible for
+   any use that may be made of the information contained therein."
+   Data diakses melalui Open-Meteo (https://open-meteo.com/).
+
+3. Penyangkalan (Disclaimer)
+   PERANGKAT LUNAK DAN BERKAS HASIL INI DISEDIAKAN "SEBAGAIMANA ADANYA"
+   ("AS IS"), TANPA JAMINAN APA PUN, BAIK TERSURAT MAUPUN TERSIRAT, TERMASUK
+   NAMUN TIDAK TERBATAS PADA JAMINAN KELAYAKAN UNTUK TUJUAN TERTENTU ATAU
+   KETIDAKPELANGGARAN HAK. PENULIS TIDAK BERTANGGUNG JAWAB ATAS KLAIM,
+   KERUSAKAN, ATAU TANGGUNG JAWAB LAINNYA YANG TIMBUL DARI PENGGUNAAN
+   REPOSITORI INI.

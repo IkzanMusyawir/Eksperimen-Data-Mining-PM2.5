@@ -11,7 +11,7 @@ LOLO,Masamba (Luwu Utara),RFR,6.377836847480932,"{'max_depth': 20, 'min_samples_
 LOLO,Masamba (Luwu Utara),LinearSVR,5.412056370010239,"{'model__C': 10.0, 'model__epsilon': 0.1}",True
 LOLO,Parepare,RFR,6.872460696727928,"{'max_depth': 20, 'min_samples_leaf': 2, 'n_estimators': 200}",True
 LOLO,Parepare,LinearSVR,5.487248251752719,"{'model__C': 0.1, 'model__epsilon': 0.0}",True
-LOLO,Selayar,RFR,6.5579121550870845,"{'max_depth': 20, 'min_samples_leaf': 2, 'n_estimators': 300}",True
+LOLO,Selayar,RFR,6.557912155087085,"{'max_depth': 20, 'min_samples_leaf': 2, 'n_estimators': 300}",True
 LOLO,Selayar,LinearSVR,5.49936752180551,"{'model__C': 0.1, 'model__epsilon': 0.1}",True
 LOLO,Watampone (Bone),RFR,6.1313520351316875,"{'max_depth': 20, 'min_samples_leaf': 2, 'n_estimators': 300}",True
 LOLO,Watampone (Bone),LinearSVR,5.334990562178803,"{'model__C': 0.1, 'model__epsilon': 0.1}",True
